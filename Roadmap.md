@@ -3,9 +3,10 @@
 
 **Requirements:**
   - Support of category combinations
-  - Validating event (checking if all mandatory fields are in place) before sending it to server
+  - Validating event (checking if all mandatory fields are in place) before sending it to the server
   - Show event date and status in the list of events
-  - Flexible representation of events on main screen (support of tabular layout and filtering)
+  - Flexible representation of events on main screen (support of tabular layout)
+  - Filtering list of events based on program data elements
   - Pulling events from API:
       - Ability to get data from server by pages
   - Program indicators:
@@ -30,3 +31,5 @@
   - Lock previous events after x hours  (API support needed)
   - Pulling events (API support needed)
   - Searching events (?)
+
+If you would like to track development progress see [milestone](https://github.com/dhis2/dhis2-android-eventcapture/milestone/1).
