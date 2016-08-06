@@ -5,8 +5,9 @@
   - Support of category combinations
   - Validating event (checking if all mandatory fields are in place) before sending it to the server
   - Show event date and status in the list of events
-  - Flexible representation of events on main screen (support of tabular layout)
-  - Filtering list of events based on program data elements
+  - Enhanced list of events:
+      - Tabular and linear layouts of the list
+      - Selecting data elements which should be shown in the list of events
   - Pulling events from API:
       - Ability to get data from server by pages
   - Program indicators:
